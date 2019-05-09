@@ -1,3 +1,11 @@
+## 2019/05/09
+### Vad har jag gjort idag?
+Idag så har jag i stort sett gjort 90% av min mobil-sida. Jag har blivit klar med layouten vilket inkluderar en hamburgarmeny som är interaktiv och transitionar korrekt, samt en header med HTML och CSS styling. Jag har dessutom implementerat all styling for mitt huvud content i index vilket inkluderar artikel-rutorna.
+### Vad hade jag för problem?
+Det har varit mycket bekymmersamt att få till rätt transitions eftersom jag har byggt av min fokus-funktion runt display element, vilket inte kan utnyttja CSS inbyggda transition funktion. Lyckligtvis så har jag en lösning i huvudet vilket kommer innebära en mycket fräsigare transition mellan en ofokuserad ruta till en fokuserad ruta, men man får bara hoppas på att man faktiskt lyckas implementera den.
+### Vad ska jag göra nästa gång?
+Nästa så ska jag bli klar med min transition i content samt så förhoppningsvis bli klar med alla mobilsidor. Den fräna transitionen kommer vara den största utmaningen i det här projektet men det kommer definitivt vara värt det. Mobilsidorna kommer vara rätt så enkla att implementera då de använder samma layout som redan har implementeras i index.
+
 ## 2019/05/02
 ### Vad har jag gjort idag?
 Idag så har jag gjort klart den slutfärdiga designen för desktop-sidan av min webbapplikation. Jag har designat fram layouten för huvudsidan, artikel-sidan, hur hamburgarmenyn ska se ut och "about us"-sidan. Detta gör mig äntligen klar med min design, vilket ger mig runt 10 dagar att färdigställa den, enkelt penkelt som man säger. 
