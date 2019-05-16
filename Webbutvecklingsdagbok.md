@@ -1,3 +1,10 @@
+## 2019/05/16
+### Vad har jag gjort idag?
+Idag så har jag för det mesta tänkt på hur jag skulle betygsätta mig själv samt skrivit en utvärdering. Utvecklingsmässigt så har jag fixat kända buggar på min webbsida, vilket inkluderar att fixa bilder, samt så har jag förbättrat textstorleken på alla sidor.
+### Vad hade jag för problem?
+Jag har inte riktigt haft några problem, eftersom jag inte har haft så mycket tid att utveckla den här lektionen.
+### Vad ska jag göra nästa gång?
+Nästa gång är den sista gången och vad jag gör beror helt på vad vi ska göra på lektionen. Utvecklingsmässigt så ska jag väl gå igenom min sida igenom försöka hitta fler saker att förbättra, om jag inte hittar någonting att förbättra så kanske jag lägger till någonting, som den scrappade språk-funktionen.
 ## 2019/05/09
 ### Vad har jag gjort idag?
 Idag så har jag i stort sett gjort 90% av min mobil-sida. Jag har blivit klar med layouten vilket inkluderar en hamburgarmeny som är interaktiv och transitionar korrekt, samt en header med HTML och CSS styling. Jag har dessutom implementerat all styling for mitt huvud content i index vilket inkluderar artikel-rutorna.
